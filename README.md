@@ -49,6 +49,8 @@ SLO (valores esperados):
  
 • Latência de até 400 ms.
 
+**OBS:** É necessário que o professor consiga rodar o teste. Se usar uma API própria, no repositório deve constar o código da API e uma pasta chamada chamada "test" com uma subpasta chamada "k6" contendo toda a estrutura dos testes de carga.
+
 **Data e Hora de Entrega**
 
 Até o dia 13 de dezembro de 2026 às 23:59:59.
