@@ -36,6 +36,7 @@ Você deve utilizar no seu teste os conceitos abaixo:
 ==> Você pode criar esse teste em uma API sua ou na API de eCommerce disponibilizada. Ou então, você pode criar esse teste na API de PETs que usamos na aula. Mas, se fizer na API de PETs, você perde 1 ponto.
 
 **API de eCommerce:**
+
 https://github.com/tiagotaq/ecommerce_performance_lab_api
 
 **Atenção!** Se o conceito tiver sido implementado no teste e não houver a explicação dele no README.md, você perderá pontos!
