@@ -42,6 +42,7 @@ https://github.com/tiagotaq/ecommerce_performance_lab_api
 **Atenção!** Se o conceito tiver sido implementado no teste e não houver a explicação dele no README.md, você perderá pontos!
 
 **Bônus**
+
 Se usar a API de eCommerce disponibilizada, essa API tem alguns endpoints com uma lentidão e erros acima do esperado. Se encontrar pelo menos 2 deles, você ganha 1 ponto.
 SLO (valores esperados):
  
