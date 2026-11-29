@@ -45,7 +45,7 @@ https://github.com/tiagotaq/ecommerce_performance_lab_api
 
 Se usar a API de eCommerce disponibilizada, essa API tem alguns endpoints com uma lentidão e erros acima do esperado. Se encontrar pelo menos 2 deles, você ganha 1 ponto.
 
-SLO (valores esperados):
+**SLO (valores esperados):**
  
 • Latência de até 400 ms.
 
