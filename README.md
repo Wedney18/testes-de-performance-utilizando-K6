@@ -68,7 +68,7 @@ Entrega Direto na plataforma na aula 09
 | Reaproveitamento de dados de outra request (exemplo: utilização de um token de autenticação gerado em outra request); | O token retornado pelo login é enviado como `Bearer` nas requests autenticadas do carrinho e do pedido. |
 | Variáveis de ambiente; | `config/env.js` lê `BASE_URL` de `__ENV.BASE_URL` e usa `http://localhost:3000` como padrão. |
 | Leitura de massa de dados de teste de arquivo externo através de Shared Array (Data Driven Test); | `tests/ecommerce.js` carrega `data/users.json` com `SharedArray` e usa os registros como modelos de usuário. |
-| `setup()` | `tests/ecommerce.js` cadastra usuários antes do início dos cenários e fornece os dados necessários aos VUs. |
+| Uso da função setup; | `tests/ecommerce.js` cadastra usuários antes do início dos cenários e fornece os dados necessários aos VUs. |
 | Criação de métricas customizadas; | `helpers/metrics.js` declara `Trend`, `Rate` e `Counter` para duração, sucesso e quantidade de pedidos. |
 | Aplicação de carga com modelo fechado (carga baseada em quantidade de usuários virtuais); | `config/scenarios.js` usa `ramping-vus` no cenário `jornada_compra_fechado`. |
 | Aplicação de carga com modelo aberto (carga baseada em um throughput); | `config/scenarios.js` usa `ramping-arrival-rate` no cenário `catalogo_aberto`, com taxa de chegada configurada. |
