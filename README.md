@@ -74,7 +74,7 @@ Entrega Direto na plataforma na aula 09
 | Modelo aberto | `config/scenarios.js` usa `ramping-arrival-rate` no cenário `catalogo_aberto`, com taxa de chegada configurada. |
 | Modularização | Cenários, URL base, dados e métricas ficam em módulos separados (`config/`, `data/` e `helpers/`); os fluxos de compra e catálogo estão em `tests/ecommerce.js`. |
 
-O enunciado indica latência esperada de até 400 ms. Os thresholds acima são os limites atualmente configurados no teste; eles não afirmam, por si só, que esse SLO de 400 ms foi atingido.
+O enunciado indica latência esperada de até 400 ms. Os thresholds acima são os limites atualmente configurados no teste eles não afirmam, por si só, que esse SLO de 400 ms foi atingido.
 
 ## Como executar
 
