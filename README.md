@@ -55,3 +55,38 @@ Até o dia 13 de dezembro de 2026 às 23:59:59.
 
 
 Entrega Direto na plataforma na aula 09
+
+## Onde os conceitos foram aplicados
+
+| Conceito | Aplicação no projeto |
+|---|---|
+| Ramp-up e ramp-down | `config/scenarios.js` define etapas em `stages` para subir, manter e reduzir a carga nos dois cenários. |
+| Think Time | `tests/ecommerce.js` usa `sleep(1)` entre ações da jornada de compra. |
+| Checks | `tests/ecommerce.js` verifica os status HTTP de cadastro, login, carrinho, pedido e consulta de produtos. |
+| Thresholds | `tests/ecommerce.js` define `http_req_duration: p(95)<1500 ms`, `http_req_failed: rate<0.10`, `checkout_duration: p(95)<1000 ms` e `checkout_success_rate: rate>0.90`. |
+| Dados únicos | `helpers/dataGenerator.js` cria e-mails com sufixos da execução, VU e iteração; o cadastro do fluxo também usa esse gerador. |
+| Reaproveitamento de dados entre requests | O token retornado pelo login é enviado como `Bearer` nas requests autenticadas do carrinho e do pedido. |
+| Variáveis de ambiente | `config/env.js` lê `BASE_URL` de `__ENV.BASE_URL` e usa `http://localhost:3000` como padrão. |
+| SharedArray / Data Driven Test | `tests/ecommerce.js` carrega `data/users.json` com `SharedArray` e usa os registros como modelos de usuário. |
+| `setup()` | `tests/ecommerce.js` cadastra usuários antes do início dos cenários e fornece os dados necessários aos VUs. |
+| Métricas customizadas | `helpers/metrics.js` declara `Trend`, `Rate` e `Counter` para duração, sucesso e quantidade de pedidos. |
+| Modelo fechado | `config/scenarios.js` usa `ramping-vus` no cenário `jornada_compra_fechado`. |
+| Modelo aberto | `config/scenarios.js` usa `ramping-arrival-rate` no cenário `catalogo_aberto`, com taxa de chegada configurada. |
+| Modularização | Cenários, URL base, dados e métricas ficam em módulos separados (`config/`, `data/` e `helpers/`); os fluxos de compra e catálogo estão em `tests/ecommerce.js`. |
+
+O enunciado indica latência esperada de até 400 ms. Os thresholds acima são os limites atualmente configurados no teste; eles não afirmam, por si só, que esse SLO de 400 ms foi atingido.
+
+## Como executar
+
+Inicie a API em um terminal:
+
+```powershell
+npm start
+```
+
+Em outro terminal, execute o teste k6. A URL é opcional; se não for definida, o teste usa `http://localhost:3000`:
+
+```powershell
+$env:BASE_URL = "http://localhost:3000"
+k6 run .\tests\ecommerce.js
+```
