@@ -72,7 +72,7 @@ Entrega Direto na plataforma na aula 09
 | Criação de métricas customizadas | `helpers/metrics.js` declara `Trend`, `Rate` e `Counter` para duração, sucesso e quantidade de pedidos. |
 | Aplicação de carga com modelo fechado (carga baseada em quantidade de usuários virtuais) | `config/scenarios.js` usa `ramping-vus` no cenário `jornada_compra_fechado`. |
 | Aplicação de carga com modelo aberto (carga baseada em um throughput) | `config/scenarios.js` usa `ramping-arrival-rate` no cenário `catalogo_aberto`, com taxa de chegada configurada. |
-| Modularização de testes | Cenários, URL base, dados e métricas ficam em módulos separados (`config/`, `data/` e `helpers/`); os fluxos de compra e catálogo estão em `tests/ecommerce.js`. |
+| Modularização de testes | Cenários, URL base, dados e métricas ficam em módulos separados (`config/`, `data/` e `helpers/`) os fluxos de compra e catálogo estão em `tests/ecommerce.js`. |
 
 O enunciado indica latência esperada de até 400 ms. Os thresholds acima são os limites atualmente configurados no teste eles não afirmam, por si só, que esse SLO de 400 ms foi atingido.
 
