@@ -1,4 +1,4 @@
-*Trabalho – Desafio de Testes de Performance com K6*
+**Trabalho – Desafio de Testes de Performance com K6**
 
 Implemente um projeto de teste de performance utilizando K6.
 
@@ -41,7 +41,7 @@ Api de eCommerce: https://github.com/tiagotaq/ecommerce_performance_lab_api
 Atenção! Se o conceito tiver sido implementado no teste e não houver a explicação dele no README.md, você perderá pontos!
 
 ---------------------------
-*Bônus*
+**Bônus**
 ---------------------------
 
 Se usar a API de eCommerce disponibilizada, essa API tem alguns endpoints com uma lentidão e erros acima do esperado. Se encontrar pelo menos 2 deles, você ganha 1 ponto.
@@ -55,17 +55,17 @@ Se usar a API de eCommerce disponibilizada, essa API tem alguns endpoints com um
 Se identificar pelo menos 2 endpoints que apresentem latência/duração média superior a 400 ms e/ou taxa de erros superior a 1%, você ganha 1 ponto adicional.
 
 ---------------------------
-*Entregáveis*
+**Entregáveis**
 ---------------------------
 
 1) URL do repositório do projeto no GitHub
 2) Arquivo html do web dashboard de uma execução do teste
 3) Um documento com uma explicação, prints, relatórios, trechos do código fonte do teste e/ou outros tipos de evidências que mostrem o endpoint localizado, a request realizada para esse endpoint, e as métricas com valores acima do esperado. Imagine que você tenha encontrado um problema em um teste de carga e quer provar que encontrou esse problema.
 
-*OBS:* É necessário que o professor consiga rodar o teste. Se usar uma API própria, no repositório deve constar o código da API e uma pasta chamada "test" com uma subpasta chamada "k6" contendo toda a estrutura dos testes de carga.
+**OBS:** É necessário que o professor consiga rodar o teste. Se usar uma API própria, no repositório deve constar o código da API e uma pasta chamada "test" com uma subpasta chamada "k6" contendo toda a estrutura dos testes de carga.
 
 --------------------------------------
-*Data e Hora de Entrega*
+**Data e Hora de Entrega**
 --------------------------------------
 Até o dia 13 de dezembro de 2026 às 23:59:59.
 
