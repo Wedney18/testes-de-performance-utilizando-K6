@@ -100,32 +100,32 @@ O teste dedicado em [`tests/bonus.js`](./tests/bonus.js) avalia um endpoint por 
 
 As duas médias excedem o SLO de 400 ms e constituem a evidência do bônus. Não foram observados erros HTTP; portanto, o resultado é baseado em latência, não em taxa de erros. A taxa média de requests reportada ao longo da execução completa foi aproximadamente 51.37 req/s para `/products` e 51.39 req/s para `/search/products`; ela inclui ramp-up e ramp-down, enquanto o platô foi configurado para 70 iterações/s.
 
-Para reproduzir, inicie a API em outro terminal e execute os comandos abaixo no PowerShell, a partir da pasta do projeto. Cada execução gera o respectivo dashboard HTML:
+Para reproduzir, inicie a API em outro terminal e execute os comandos abaixo no Git Bash, a partir da pasta do projeto. Cada execução gera o respectivo dashboard HTML:
 
-```powershell
-$env:K6_WEB_DASHBOARD = "true"
-$env:ENDPOINT = "products"
-$env:K6_WEB_DASHBOARD_EXPORT = "bonus-products.html"
-k6 run .\tests\bonus.js
+```bash
+export K6_WEB_DASHBOARD=true
+export ENDPOINT=products
+export K6_WEB_DASHBOARD_EXPORT=bonus-products.html
+k6 run tests/bonus.js
 
-$env:ENDPOINT = "search"
-$env:K6_WEB_DASHBOARD_EXPORT = "bonus-search.html"
-k6 run .\tests\bonus.js
+export ENDPOINT=search
+export K6_WEB_DASHBOARD_EXPORT=bonus-search.html
+k6 run tests/bonus.js
 ```
 
-O documento que associa cada endpoint, request, carga e métrica está em [`evidencias_bonus_performance_k6.docx`](./evidencias_bonus_performance_k6.docx). Mantenha esse documento e os dois relatórios HTML junto ao projeto para entrega.
+O documento que associa cada endpoint, request, carga e métrica está em [`evidencias_bonus_performance_k6.pdf`](./evidencias_bonus_performance_k6.pdf). Mantenha esse documento e os dois relatórios HTML junto ao projeto para entrega.
 
 ## Como executar
 
-Inicie a API em um terminal:
+Inicie a API em um terminal Git Bash, a partir da pasta do projeto:
 
-```powershell
+```bash
 npm start
 ```
 
-Em outro terminal, execute o teste k6. A URL é opcional; se não for definida, o teste usa `http://localhost:3000`:
+Em outro terminal Git Bash, execute o teste k6. A URL é opcional; se não for definida, o teste usa `http://localhost:3000`:
 
-```powershell
-$env:BASE_URL = "http://localhost:3000"
-k6 run .\tests\ecommerce.js
+```bash
+export BASE_URL=http://localhost:3000
+k6 run tests/ecommerce.js
 ```
