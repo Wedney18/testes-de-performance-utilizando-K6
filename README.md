@@ -5,17 +5,31 @@ Implemente um projeto de teste de performance utilizando K6.
 Você deve utilizar no seu teste os conceitos abaixo:
 
 • Rampup e Rampdown (stages)
+
 • Think Time (sleep)
+
 • Checks
+
 • Thresholds
+
 • Geração dinâmica de dados para cadastros com informações que não podem ser repetidas (exemplo: geração de dados únicos para cadastrar um usuário ou pet)
+
 • Reaproveitamento de dados de outra request (exemplo: utilização de um token de autenticação gerado em outra request)
+
 • Variáveis de ambiente
-• Leitura e utilização de massa de dados de teste de arquivo externo através de shared array (Data Driven Test)
+
+
+• Leitura e utilização de massa de dados
+de teste de arquivo externo através de shared array (Data Driven Test)
+
 • Uso da função "setup"
+
 • Criação de métricas customizadas
+
 • Aplicação de carga com modelo fechado (carga baseada em quantidade de usuários virtuais)
+
 • Aplicação de carga com modelo aberto (carga baseada em um throughput)
+
 • Modularização de testes
 
 ==> O README.md do projeto deve conter uma explicação onde cada conceito acima foi aplicado no código.
@@ -33,7 +47,9 @@ Atenção! Se o conceito tiver sido implementado no teste e não houver a explic
 Se usar a API de eCommerce disponibilizada, essa API tem alguns endpoints com uma lentidão e erros acima do esperado. Se encontrar pelo menos 2 deles, você ganha 1 ponto.
 
 • SLO (valores esperados para todos os endpoints da API): 
+
 • Latência/Duração média das requests de até 400ms
+
 • 1% de erros (erros da aplicação mesmo, não erros causados pelo teste ao enviar uma requisição inválida)
 
 Se identificar pelo menos 2 endpoints que apresentem latência/duração média superior a 400 ms e/ou taxa de erros superior a 1%, você ganha 1 ponto adicional.
