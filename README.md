@@ -32,9 +32,9 @@ de teste de arquivo externo através de shared array (Data Driven Test)
 
 • Modularização de testes
 
-==> O README.md do projeto deve conter uma explicação onde cada conceito acima foi aplicado no código.
+**O README.md do projeto deve conter uma explicação onde cada conceito acima foi aplicado no código.**
 
-==> Você pode criar esse teste em uma API sua ou na API de eCommerce a ser disponibilizada. Ou então, você pode criar esse teste na API de PETs que usamos na aula. Mas se fizer na API de PETs, você perde 1 ponto.
+**Você pode criar esse teste em uma API sua ou na API de eCommerce a ser disponibilizada. Ou então, você pode criar esse teste na API de PETs que usamos na aula. Mas se fizer na API de PETs, você perde 1 ponto.**
 
 Api de eCommerce: https://github.com/tiagotaq/ecommerce_performance_lab_api
 
