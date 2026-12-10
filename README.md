@@ -89,7 +89,7 @@ Até o dia 13 de dezembro de 2026 às 23:59:59.
 
 O enunciado indica latência esperada de até 400 ms. Os thresholds acima são os limites atualmente configurados no teste eles não afirmam, por si só, que esse SLO de 400 ms foi atingido.
 
-## Bônus: evidências de performance
+## Bônus: Evidências de performance
 
 O teste dedicado em [`tests/bonus.js`](./tests/bonus.js) avalia um endpoint por execução, com requisições GET válidas e um request por iteração. O cenário usa `ramping-arrival-rate`: começa em 10 iterações/s, sobe até 70 em 20 segundos, mantém 70 por 30 segundos e reduz até zero em 20 segundos (`preAllocatedVUs: 150`, `maxVUs: 200`).
 
