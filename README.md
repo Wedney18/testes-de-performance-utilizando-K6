@@ -98,7 +98,7 @@ O teste dedicado em [`tests/bonus.js`](./tests/bonus.js) avalia um endpoint por 
 | `GET /products?page=1&limit=20` | 610 ms | HTTP 200: 100%; falhas: 0.0% | [`bonus-products.html`](./bonus-products.html) |
 | `GET /search/products?q=Notebook&page=1&limit=20` | 1.000 ms | HTTP 200: 100%; falhas: 0.0% | [`bonus-search.html`](./bonus-search.html) |
 
-As duas médias excedem o SLO de 400 ms e constituem a evidência do bônus. Não foram observados erros HTTP; portanto, o resultado é baseado em latência, não em taxa de erros. A taxa média de requests reportada ao longo da execução completa foi aproximadamente 51.37 req/s para `/products` e 51.39 req/s para `/search/products`; ela inclui ramp-up e ramp-down, enquanto o platô foi configurado para 70 iterações/s.
+As duas médias excedem o SLO de 400 ms e constituem a evidência do bônus. Não foram observados erros HTTP. Portanto, o resultado é baseado em latência, não em taxa de erros. A taxa média de requests reportada ao longo da execução completa foi aproximadamente 51.37 req/s para `/products` e 51.39 req/s para `/search/products` ela inclui ramp-up e ramp-down, enquanto o platô foi configurado para 70 iterações/s.
 
 Para reproduzir, inicie a API em outro terminal e execute os comandos abaixo no Git Bash, a partir da pasta do projeto. Cada execução gera o respectivo dashboard HTML:
 
