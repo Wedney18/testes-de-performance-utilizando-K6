@@ -93,7 +93,7 @@ O enunciado indica latência esperada de até 400 ms. Os thresholds acima são o
 
 O dashboard da execução principal de `tests/ecommerce.js` está em [`dashboard-ecommerce.html`](./dashboard-ecommerce.html). Para reproduzi-lo, inicie a API e execute o teste com a exportação do dashboard habilitada. O arquivo será salvo na raiz do projeto.
 
-Nesta execução, foram registradas 1.699 requests, com duração média de 54,36 ms e p(95) de 86,26 ms. A taxa de falhas HTTP foi de 5,06%. A métrica `checkout_success_rate` ficou em 10,41% (10 de 96), abaixo do threshold configurado de 90%. Portanto a execução terminou com falha de threshold. O relatório deve ser interpretado como evidência dessa execução, não como aprovação de todos os thresholds nem como confirmação isolada de falha da API.
+Nesta execução, foram registradas 1.710 requests, com duração média de 50,88 ms e p(95) de 74,83 ms. A taxa de falhas HTTP foi de 4,91%. A métrica `checkout_success_rate` ficou em 15,15% (15 de 99), abaixo do threshold configurado de 90%. Portanto a execução terminou com falha de threshold. O relatório deve ser interpretado como evidência dessa execução, não como aprovação de todos os thresholds nem como confirmação isolada de falha da API.
 
 ## Bônus: Evidências de performance
 
@@ -101,10 +101,10 @@ O teste dedicado em [`tests/bonus.js`](./tests/bonus.js) avalia um endpoint por 
 
 | Endpoint e request | Duração média observada | Checks / falhas HTTP | Relatório |
 |---|---:|---|---|
-| `GET /products?page=1&limit=20` | 610 ms | HTTP 200: 100%; falhas: 0.0% | [`bonus-products.html`](./bonus-products.html) |
-| `GET /search/products?q=Notebook&page=1&limit=20` | 1.000 ms | HTTP 200: 100%; falhas: 0.0% | [`bonus-search.html`](./bonus-search.html) |
+| `GET /products?page=1&limit=20` | 611,21 ms | HTTP 200: 100%; falhas: 0.0% | [`bonus-products.html`](./bonus-products.html) |
+| `GET /search/products?q=Notebook&page=1&limit=20` | 1,4 s | HTTP 200: 100%; falhas: 0.0% | [`bonus-search.html`](./bonus-search.html) |
 
-As duas médias excedem o SLO de 400 ms e constituem a evidência do bônus. Não foram observados erros HTTP. Portanto, o resultado é baseado em latência, não em taxa de erros. A taxa média de requests reportada ao longo da execução completa foi aproximadamente 51.37 req/s para `/products` e 51.39 req/s para `/search/products` ela inclui ramp-up e ramp-down, enquanto o platô foi configurado para 70 iterações/s.
+As duas médias excedem o SLO de 400 ms e constituem a evidência do bônus. Não foram observados erros HTTP. Portanto, o resultado é baseado em latência, não em taxa de erros. A taxa média de requests reportada ao longo da execução completa foi aproximadamente 51,41 req/s para cada endpoint; ela inclui ramp-up e ramp-down, enquanto o platô foi configurado para 70 iterações/s.
 
 Para reproduzir, inicie a API em outro terminal e execute os comandos abaixo no Git Bash, a partir da pasta do projeto. Cada execução gera o respectivo dashboard HTML:
 
