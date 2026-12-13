@@ -93,7 +93,7 @@ O enunciado indica latência esperada de até 400 ms. Os thresholds acima são o
 
 O dashboard da execução principal de `tests/ecommerce.js` está em [`dashboard-ecommerce.html`](./dashboard-ecommerce.html). Para reproduzi-lo, inicie a API e execute o teste com a exportação do dashboard habilitada. O arquivo será salvo na raiz do projeto.
 
-Nesta execução, foram registradas 1.699 requests, com duração média de 54,36 ms e p(95) de 86,26 ms. A taxa de falhas HTTP foi de 5,06%. A métrica `checkout_success_rate` ficou em 10,41% (10 de 96), abaixo do threshold configurado de 90%, portanto a execução terminou com falha de threshold. O relatório deve ser interpretado como evidência dessa execução, não como aprovação de todos os thresholds nem como confirmação isolada de falha da API.
+Nesta execução, foram registradas 1.699 requests, com duração média de 54,36 ms e p(95) de 86,26 ms. A taxa de falhas HTTP foi de 5,06%. A métrica `checkout_success_rate` ficou em 10,41% (10 de 96), abaixo do threshold configurado de 90%. Portanto a execução terminou com falha de threshold. O relatório deve ser interpretado como evidência dessa execução, não como aprovação de todos os thresholds nem como confirmação isolada de falha da API.
 
 ## Bônus: Evidências de performance
 
