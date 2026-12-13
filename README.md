@@ -89,6 +89,12 @@ Até o dia 13 de dezembro de 2026 às 23:59:59.
 
 O enunciado indica latência esperada de até 400 ms. Os thresholds acima são os limites atualmente configurados no teste eles não afirmam, por si só, que esse SLO de 400 ms foi atingido.
 
+## Dashboard da execução principal
+
+O dashboard da execução principal de `tests/ecommerce.js` está em [`dashboard-ecommerce.html`](./dashboard-ecommerce.html). Para reproduzi-lo, inicie a API e execute o teste com a exportação do dashboard habilitada; o arquivo será salvo na raiz do projeto.
+
+Nesta execução, foram registradas 1.699 requests, com duração média de 54,36 ms e p(95) de 86,26 ms. A taxa de falhas HTTP foi de 5,06%. A métrica `checkout_success_rate` ficou em 10,41% (10 de 96), abaixo do threshold configurado de 90%, portanto a execução terminou com falha de threshold. O relatório deve ser interpretado como evidência dessa execução, não como aprovação de todos os thresholds nem como confirmação isolada de falha da API.
+
 ## Bônus: Evidências de performance
 
 O teste dedicado em [`tests/bonus.js`](./tests/bonus.js) avalia um endpoint por execução, com requisições GET válidas e um request por iteração. O cenário usa `ramping-arrival-rate`: começa em 10 iterações/s, sobe até 70 em 20 segundos, mantém 70 por 30 segundos e reduz até zero em 20 segundos (`preAllocatedVUs: 150`, `maxVUs: 200`).
@@ -123,9 +129,11 @@ Inicie a API em um terminal Git Bash, a partir da pasta do projeto:
 npm start
 ```
 
-Em outro terminal Git Bash, execute o teste k6. A URL é opcional; se não for definida, o teste usa `http://localhost:3000`:
+Em outro terminal Git Bash, execute o teste k6. A URL é opcional, se não for definida, o teste usa `http://localhost:3000`:
 
 ```bash
 export BASE_URL=http://localhost:3000
+export K6_WEB_DASHBOARD=true
+export K6_WEB_DASHBOARD_EXPORT=dashboard-ecommerce.html
 k6 run tests/ecommerce.js
 ```
